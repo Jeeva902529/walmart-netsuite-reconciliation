@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Composer dependencies (install via `composer install`)
+/NS/vendor/
+/walmart/vendor/
+vendor/
+
+# Uploaded spreadsheets & generated CSV exports (no client data in Git)
+/NS/uploads/*
+!/NS/uploads/.gitkeep
+/walmart/uploads/*
+!/walmart/uploads/.gitkeep
+/exports/orders/*
+!/exports/orders/.gitkeep
+/exports/refund/*
+!/exports/refund/.gitkeep
+/exports/other/*
+!/exports/other/.gitkeep
+
+*.xlsx
+*.xls
+*.csv
+*.zip
+~$*
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
